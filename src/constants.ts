@@ -25,6 +25,25 @@ export const JERSEYS: Jersey[] = [
     patch: 'Champions'
   },
   {
+    id: 'rma-away-26-bellingham-xl',
+    name: 'Real Madrid - Visitante - 26/27',
+    team: 'Real Madrid',
+    league: 'La Liga',
+    price: 30,
+    image: 'https://lh3.googleusercontent.com/d/1f9OM2k-b8P3QWMn8TM5pSUa4itOaI-uv',
+    images: [
+      'https://lh3.googleusercontent.com/d/1f9OM2k-b8P3QWMn8TM5pSUa4itOaI-uv',
+      'https://lh3.googleusercontent.com/d/1AEEuPIec_GQ2tmlR_CoT5uFFSEbgZOMR'
+    ],
+    style: 'Fan',
+    size: 'XL',
+    season: '26/27',
+    type: 'Visitante',
+    playerName: 'BELLINGHAM',
+    number: '5',
+    patch: 'Champions'
+  },
+  {
     id: 'bar-away-26-raphinha-xl',
     name: 'Barcelona - Visitante - 26/27',
     team: 'Barcelona',
@@ -276,6 +295,26 @@ export const JERSEYS: Jersey[] = [
     playerName: 'HENRY',
     number: '14',
     patch: 'Premier League'
+  },
+  // Año 1998
+  {
+    id: 'fra-retro-98-zidane-l',
+    name: 'Francia - Local - 1998',
+    team: 'Francia',
+    league: 'Selecciones',
+    price: 35,
+    image: 'https://lh3.googleusercontent.com/d/1-U9a7EInUBzHeMZJwAb9gcTiWSlD0EOw',
+    images: [
+      'https://lh3.googleusercontent.com/d/1-U9a7EInUBzHeMZJwAb9gcTiWSlD0EOw',
+      'https://lh3.googleusercontent.com/d/1nMrhvg33JCf4NEhTUZH_K3pzx1cENIg3'
+    ],
+    style: 'Retro',
+    size: 'L',
+    season: '1998',
+    type: 'Local',
+    playerName: 'ZIDANE',
+    number: '10',
+    patch: 'Sin Parche'
   },
   // Temporada 1990
   {
